@@ -1,4 +1,5 @@
-By Default, Settings Values will attempt to be read from the following locations in the following order:
+## By Default
+Settings Values will attempt to be read from the following locations in the following order:
 
 * `HKLM\SOFTWARE\Policies\Robert Maehl Software\MSEdgeRedirect`
 * `HKLM\SOFTWARE\Robert Maehl Software\MSEdgeRedirect`
@@ -6,7 +7,8 @@ By Default, Settings Values will attempt to be read from the following locations
 * `%LocalAppData%\MSEdgeRedirect\Settings.ini`
 * `.\Settings.ini`
 
-In Portable Mode, Settings Values will attempt to be read from the following locations in the following order:
+## In Portable Mode
+Settings Values will attempt to be read from the following locations in the following order:
 
 * `HKLM\SOFTWARE\Policies\Robert Maehl Software\MSEdgeRedirect`
 * `.\Settings.ini`
