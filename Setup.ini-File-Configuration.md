@@ -7,6 +7,7 @@ Mode|* Active<br />* Service|**IF ACTIVE:** a system-wide, always ready, insta
 ## Settings Section
 Key Name|Valid Values|Description|Default|Version Added|Last Modified
 ----|----|----|----|----|-----
+Edges|* Stable<br />* Beta<br />* Dev<br />* Canary|**ONLY VALID FOR *ACTIVE* MODE**<br />A **comma separated** list of Edge Browsers to redirect|Stable, Beta|0.5.0.0|-
 NoApps|* True<br />* False|**IF TRUE:** de-embeds Windows Store "apps" that run in Edge to their fallback URLs (TikTok, Twitter, Wikipedia, and more)|False|0.5.0.0|-
 NoBing|* True<br />* False|**IF TRUE:** redirects Bing Searches to the Search Engine as configured using the *Search* key|False|0.5.0.0|-
 NoPDFs|* True<br />* False|**IF TRUE:** redirects PDF files to the Application Path as configured using the *PDFApp* key|False|0.5.0.0|-
