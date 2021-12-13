@@ -5,7 +5,7 @@ Managed|* True<br />* False|**IF TRUE:** sets values in `HKLM\SOFTWARE\Policie
 Mode|* Active<br />* Service|**IF ACTIVE:** a system-wide, always ready, install via [Image File Execution Options](https://docs.microsoft.com/en-us/previous-versions/windows/desktop/xperf/image-file-execution-options) is made in Program Files<br />**IF SERVICE:** a single user install is made in LocalAppData. The application will only run if set to run on startup, or manually executed.|Service|0.5.0.0|-
 
 ## Settings Section
-Key Name|Valid Values|Description|Default|Version Added|Last Modified
+Key Name|Valid Values|Description|Default|Added|Modified
 ----|----|----|----|----|-----
 Edges|* Stable<br />* Beta<br />* Dev<br />* Canary|**ONLY VALID FOR *ACTIVE* MODE**<br />A **comma separated** list of Edge Browsers to redirect|Stable, Beta|0.5.0.0|-
 NoApps|* True<br />* False|**IF TRUE:** de-embeds Windows Store "apps" that run in Edge to their fallback URLs (TikTok, Twitter, Wikipedia, and more)|False|0.5.0.0|-
