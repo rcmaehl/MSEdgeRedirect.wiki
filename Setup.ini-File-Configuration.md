@@ -35,6 +35,6 @@ NoUpdates=True
 PDFApp=C:\Program Files (x86)\Google\Chrome\Application\chrome.exe
 Search=Custom
 SearchPath=https://search.aol.com/aol/search?q=
-StartMenu=Full
+StartMenu=AppOnly
 Startup=False
 ```
