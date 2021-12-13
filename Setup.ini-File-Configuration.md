@@ -18,3 +18,23 @@ Search|* Ask<br />* Baidu<br />* Custom<br />* DuckDuckGo<br />* Ecosia<br /
 SearchPath|`<URL>`|A URL path that the search query will be appended to|`<empty>`|0.5.0.0|-
 StartMenu|* Full<br />* AppOnly<br />* None|**ONLY VALID FOR *SERVICE* MODE**, Shortcuts added to `shell:common programs` for *System* Type or `shell:programs` for *User* Type<br />**IF FULL:** the application adds start menu items for launching the application and configuring it<br />**IF APPONLY:** the application adds a start menu item only for launching the application|Full|0.5.0.0|-
 Startup|* True<br />* False|**ONLY VALID FOR *SERVICE* MODE**<br />**IF TRUE:** the application runs on startup by adding a shortcut to `shell:common startup` for *System* Type or `shell:startup` for *User* Type|True|0.5.0.0|-
+
+## Example File
+```
+[Config]
+Managed=True
+Mode=Active
+
+[Settings]
+Edges=Stable,Beta,Dev,Canary
+NoApps=True
+NoBing=True
+NoPDFs=True
+NoTray=True
+NoUpdates=True
+PDFApp=C:\Program Files (x86)\Google\Chrome\Application\chrome.exe
+Search=Custom
+SearchPath=https://search.aol.com/aol/search?q=
+StartMenu=Full
+Startup=False
+```
