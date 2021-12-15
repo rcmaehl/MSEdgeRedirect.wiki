@@ -12,7 +12,7 @@ See https://devblogs.microsoft.com/oldnewthing/20080926-00/?p=20743
 ## Deploying with Powershell Scripts
 1. Put the `Setup.ini` file in the same directory as MSEdgeRedirect.exe
 
-2. Run `$exit=(Start-Process MSEdgeRedirect.exe -ArgumentList "/si" -PassThru -Wait).ExitCode`
+2. Run `$exit=(Start-Process MSEdgeRedirect.exe -ArgumentList "/silentinstall" -PassThru -Wait).ExitCode`
 
 3. `$exit` will report a code from the Return Values table
 
