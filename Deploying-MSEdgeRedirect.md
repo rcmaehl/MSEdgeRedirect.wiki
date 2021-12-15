@@ -24,7 +24,7 @@ Int|Name|Reason(s)
 ----|----|----
 0|ERROR_SUCCESS|Install was successful
 2|ERROR_FILE_NOT_FOUND|Setup.ini was not found
-5|ERROR_ACCESS_DENIED|The program was ran without admin rights during: <br />* `Managed` set to `True`<br />* `Mode` set to `Service`<br />* An existing install was made with Admin Rights
+5|ERROR_ACCESS_DENIED|The program was ran without admin rights during: <br />* `Managed` set to `True`<br />* `Mode` set to `Service`<br />* An update to an existing Admin Rights install
 87|ERROR_INVALID_PARAMETER|A passed command line flag was incorrect
 160|ERROR_BAD_ARGUMENTS|The Setup.ini file had one or more invalid values
 216|ERROR_EXE_MACHINE_TYPE_MISMATCH|You are running `MSEdgeRedirect_x86.exe` on a 64-bit machine
