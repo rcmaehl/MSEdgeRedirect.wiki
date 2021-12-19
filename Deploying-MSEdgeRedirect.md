@@ -2,6 +2,8 @@
 
 Create a Setup.ini file using the following guide
 
+&nbsp;
+
 ## Config Section
 Key Name|Valid Values|Description|Default|Version Added|Last Modified
 ----|----|----|----|----|----
@@ -14,11 +16,12 @@ Key Name|Valid Values|Description|Default|Added|Modified
 Edges|* Stable<br />* Beta<br />* Dev<br />* Canary|**ONLY VALID FOR *ACTIVE* MODE**<br />A **comma separated** list of Edge Browsers to redirect|Stable, Beta|0.5.0.0|-
 NoApps|* True<br />* False|**IF TRUE:** de-embeds Windows Store "apps" that run in Edge to their fallback URLs (TikTok, Twitter, Wikipedia, and more)|False|0.5.0.0|-
 NoBing|* True<br />* False|**IF TRUE:** redirects Bing Searches to the Search Engine as configured using the *Search* key|False|0.5.0.0|-
+NoEdge|* True<br />* False|**IF TRUE:** prevents any Microsoft Edge from launching, instead launching the default browser|False|0.6.0.0|-
 NoPDFs|* True<br />* False|**IF TRUE:** redirects PDF files to the Application Path as configured using the *PDFApp* key|False|0.5.0.0|-
 NoTray|* True<br />* False|**ONLY VALID FOR *SERVICE* MODE**<br />**IF TRUE:** hides the system tray icon for MSEdgeRedirect|False|0.5.0.0|-
 NoUpdates|* True<br />* False|**IF TRUE:** prevents the application from checking for updates|False|0.5.0.0|-
 PDFApp|`<File Path>`|A non-relative path to an executable that will handle redirected PDF files|`<empty>`|0.5.0.0|-
-Search|* Ask<br />* Baidu<br />* Custom<br />* DuckDuckGo<br />* Ecosia<br />* Google<br />* Sogou<br />* Yahoo<br />* Yandex|**IF SET:** Redirects Web Searches to the Search Engine selected<br />**IF CUSTOM:** Redirects Web Searches to the URL as configured using the *SearchPath* key|`<empty>`|0.5.0.0|-
+Search|* Ask<br />* Baidu<br />* Custom<br />\*&nbsp;DuckDuckGo<br />* Ecosia<br />* Google<br />* Sogou<br />* Yahoo<br />* Yandex|**IF SET:** Redirects Web Searches to the Search Engine selected<br />**IF CUSTOM:** Redirects Web Searches to the URL as configured using the *SearchPath* key|`<empty>`|0.5.0.0|-
 SearchPath|`<URL>`|A URL path that the search query will be appended to|`<empty>`|0.5.0.0|-
 StartMenu|* Full<br />* AppOnly<br />* None|**ONLY VALID FOR *SERVICE* MODE**, Shortcuts added to `shell:common programs` for *System* Type or `shell:programs` for *User* Type<br />**IF FULL:** the application adds start menu items for launching the application and configuring it<br />**IF APPONLY:** the application adds a start menu item only for launching the application|Full|0.5.0.0|-
 Startup|* True<br />* False|**ONLY VALID FOR *SERVICE* MODE**<br />**IF TRUE:** the application runs on startup by adding a shortcut to `shell:common startup` for *System* Type or `shell:startup` for *User* Type|True|0.5.0.0|-
@@ -43,7 +46,9 @@ StartMenu=AppOnly
 Startup=False
 ```
 
-# Deploying MSEdgeRedirect
+&nbsp;
+
+# Deploying
 
 ## Deploying with Batch Files
 1. Put the `Setup.ini` file in the same directory as MSEdgeRedirect.exe
@@ -77,4 +82,8 @@ Int|Name|Reason(s)
 216|ERROR_EXE_MACHINE_TYPE_MISMATCH|You are running `MSEdgeRedirect_x86.exe` on a 64-bit machine
 4315|ERROR_MEDIA_INCOMPATIBLE|Microsoft Edge is currently set as the default browser. The action was aborted to prevent infinite looping.
 
+&nbsp;
 
+# Continuous Use
+
+If you have not set `NoEdge` to `True`, it is _highly_ recommended that you create a task scheduler task to keep msedge_no_ifeo.exe updated. Example Task Scheduler Tasks can be found in the [Task Scheduler Tasks folder in the Assets Folder](https://github.com/rcmaehl/MSEdgeRedirect/tree/main/Assets/Task%20Scheduler%20Tasks).
