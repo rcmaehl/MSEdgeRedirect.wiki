@@ -36,6 +36,7 @@ Mode=Active
 Edges=Stable,Beta,Dev,Canary
 NoApps=True
 NoBing=True
+NoEdge=True
 NoPDFs=True
 NoTray=True
 NoUpdates=True
