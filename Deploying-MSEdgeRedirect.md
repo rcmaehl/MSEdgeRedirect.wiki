@@ -23,7 +23,7 @@ NoUpdates|* True<br />* False|**IF TRUE:** prevents the application from check
 PDFApp|`<File Path>`|A non-relative path to an executable that will handle redirected PDF files|`<empty>`|0.5.0.0|-
 Search|* Ask<br />* Baidu<br />* Custom<br />\*&nbsp;DuckDuckGo<br />* Ecosia<br />* Google<br />* Sogou<br />* Yahoo<br />* Yandex|**IF SET:** Redirects Web Searches to the Search Engine selected<br />**IF CUSTOM:** Redirects Web Searches to the URL as configured using the *SearchPath* key|`<empty>`|0.5.0.0|-
 SearchPath|`<URL>`|A URL path that the search query will be appended to|`<empty>`|0.5.0.0|-
-StartMenu|* Full<br />* AppOnly<br />* None|**ONLY VALID FOR *SERVICE* MODE**, Shortcuts added to `shell:common programs` for *System* Type or `shell:programs` for *User* Type<br />**IF FULL:** the application adds start menu items for launching the application and configuring it<br />**IF APPONLY:** the application adds a start menu item only for launching the application|Full|0.5.0.0|-
+StartMenu|* Full<br />* AppOnly<br />* None|Shortcuts added to `shell:common programs` for *System* Type or `shell:programs` for *User* Type<br />**IF FULL:** the application adds start menu items for launching the application and configuring it<br /><br />**ONLY VALID FOR *SERVICE* MODE:**<br /><br />**IF APPONLY:** the application adds a start menu item only for launching the application|Full|0.5.0.0|0.6.0.0
 Startup|* True<br />* False|**ONLY VALID FOR *SERVICE* MODE**<br />**IF TRUE:** the application runs on startup by adding a shortcut to `shell:common startup` for *System* Type or `shell:startup` for *User* Type|True|0.5.0.0|-
 
 ## Example File
