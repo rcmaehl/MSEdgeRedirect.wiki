@@ -8,23 +8,23 @@ Create a Setup.ini file using the following guide
 Key Name|Valid Values|Description|Default|Version Added|Last Modified
 ----|----|----|----|----|----
 Managed|* True<br />* False|**IF TRUE:** sets values in `HKLM\SOFTWARE\Policies\Robert Maehl Software\MSEdgeRedirect`. The application will ignore settings in `HKLM\SOFTWARE\Robert Maehl Software\MSEdgeRedirect` or `HKCU\SOFTWARE\Robert Maehl Software\MSEdgeRedirect`|False|0.5.0.0|-
-Mode|* Active<br />* Service|**IF ACTIVE:** a system-wide, always ready, install via [Image File Execution Options](https://docs.microsoft.com/en-us/previous-versions/windows/desktop/xperf/image-file-execution-options) is made in Program Files<br />**IF SERVICE:** a single user install is made in LocalAppData. The application will only run if set to run on startup, or manually executed.|Service|0.5.0.0|-
+Mode|* Active<br />* Service|**IF ACTIVE:** a system-wide, always ready, install via [Image File Execution Options](https://docs.microsoft.com/en-us/previous-versions/windows/desktop/xperf/image-file-execution-options) is made in Program Files<br /><br />**IF SERVICE:** a single user install is made in LocalAppData. The application will only run if set to run on startup, or manually executed.|Service|0.5.0.0|-
 
 ## Settings Section
 Key Name|Valid Values|Description|Default|Added|Modified
 ----|----|----|----|----|-----
-Edges|* Stable<br />* Beta<br />* Dev<br />* Canary|**ONLY VALID FOR *ACTIVE* MODE**<br />A **comma separated** list of Edge Browsers to redirect|Stable, Beta|0.5.0.0|-
+Edges|* Stable<br />* Beta<br />* Dev<br />* Canary|**ONLY VALID FOR *ACTIVE* MODE**<br /><br />A **comma separated** list of Edge Browsers to redirect|Stable, Beta|0.5.0.0|-
 NoApps|* True<br />* False|**IF TRUE:** de-embeds Windows Store "apps" that run in Edge to their fallback URLs (TikTok, Twitter, Wikipedia, and more)|False|0.5.0.0|-
 NoBing|* True<br />* False|**IF TRUE:** redirects Bing Searches to the Search Engine as configured using the *Search* key|False|0.5.0.0|-
 NoEdge|* True<br />* False|**IF TRUE:** prevents any Microsoft Edge from launching, instead launching the default browser|False|0.6.0.0|-
 NoPDFs|* True<br />* False|**IF TRUE:** redirects PDF files to the Application Path as configured using the *PDFApp* key|False|0.5.0.0|-
-NoTray|* True<br />* False|**ONLY VALID FOR *SERVICE* MODE**<br />**IF TRUE:** hides the system tray icon for MSEdgeRedirect|False|0.5.0.0|-
+NoTray|* True<br />* False|**ONLY VALID FOR *SERVICE* MODE**<br /><br />**IF TRUE:** hides the system tray icon for MSEdgeRedirect|False|0.5.0.0|-
 NoUpdates|* True<br />* False|**IF TRUE:** prevents the application from checking for updates|False|0.5.0.0|-
 PDFApp|`<File Path>`|A non-relative path to an executable that will handle redirected PDF files|`<empty>`|0.5.0.0|-
-Search|* Ask<br />* Baidu<br />* Custom<br />\*&nbsp;DuckDuckGo<br />* Ecosia<br />* Google<br />* Sogou<br />* Yahoo<br />* Yandex|**IF SET:** Redirects Web Searches to the Search Engine selected<br />**IF CUSTOM:** Redirects Web Searches to the URL as configured using the *SearchPath* key|`<empty>`|0.5.0.0|-
+Search|* Ask<br />* Baidu<br />* Custom<br />\*&nbsp;DuckDuckGo<br />* Ecosia<br />* Google<br />* Sogou<br />* Yahoo<br />* Yandex|**IF SET:** Redirects Web Searches to the Search Engine selected<br /><br />**IF CUSTOM:** Redirects Web Searches to the URL as configured using the *SearchPath* key|`<empty>`|0.5.0.0|-
 SearchPath|`<URL>`|A URL path that the search query will be appended to|`<empty>`|0.5.0.0|-
-StartMenu|* Full<br />* AppOnly<br />* None|Shortcuts added to `shell:common programs` for *System* Type or `shell:programs` for *User* Type<br />**IF FULL:** the application adds start menu items for launching the application and configuring it<br /><br />**ONLY VALID FOR *SERVICE* MODE:**<br /><br />**IF APPONLY:** the application adds a start menu item only for launching the application|Full|0.5.0.0|0.6.0.0
-Startup|* True<br />* False|**ONLY VALID FOR *SERVICE* MODE**<br />**IF TRUE:** the application runs on startup by adding a shortcut to `shell:common startup` for *System* Type or `shell:startup` for *User* Type|True|0.5.0.0|-
+StartMenu|* Full<br />* AppOnly<br />* None|Shortcuts added to `shell:common programs` for *Active* Type or `shell:programs` for *Service* Type<br /><br />**IF FULL:** the application adds start menu items for launching the application and configuring it<br /><br />**ONLY VALID FOR *SERVICE* MODE:**<br /><br />**IF APPONLY:** the application adds a start menu item only for launching the application|Full|0.5.0.0|0.6.0.0
+Startup|* True<br />* False|**ONLY VALID FOR *SERVICE* MODE**<br /><br />**IF TRUE:** the application runs on startup by adding a shortcut to `shell:common startup` for *System* Type or `shell:startup` for *User* Type|True|0.5.0.0|-
 
 ## Example File
 ```
