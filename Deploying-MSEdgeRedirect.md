@@ -91,4 +91,4 @@ Int|Name|Reason(s)
 
 # Maintenance and Continuous Use
 
-If you have not set `NoEdge` to `True`, it is _highly_ recommended that you create a task scheduler task to keep msedge_no_ifeo.exe updated. Example Task Scheduler Tasks can be found in the [Task Scheduler Tasks folder in the Assets Folder](https://github.com/rcmaehl/MSEdgeRedirect/tree/main/Assets/Task%20Scheduler%20Tasks).
+It is _highly_ recommended that you create a task scheduler task to keep msedge_no_ifeo.exe updated. Example Task Scheduler Tasks can be found in the [Task Scheduler Tasks folder in the Assets Folder](https://github.com/rcmaehl/MSEdgeRedirect/tree/main/Assets/Task%20Scheduler%20Tasks).
