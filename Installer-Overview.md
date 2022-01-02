@@ -1,6 +1,6 @@
-![image](https://user-images.githubusercontent.com/716581/146102753-525b2f35-b883-4702-86a1-32308c014053.png)
+## Mode Page
 
-## Mode
+<Image Placeholder>
 
 ### * Active Mode
 
@@ -18,4 +18,14 @@ The system tray icon can be hidden by various means. Selecting `Hide MSEdge Redi
 
 ----
 
-## Options
+## Settings Page
+
+<Image Placeholder>
+
+### * De-embed Windows Store 'Apps'
+
+This option converts web apps from the Windows Store to their actual web pages in the browser. Any app that states "This app requires the latest version of Microsoft Edge" is a web app and will be de-embedded if this option is selected. An example of this is the [Wikipedia app](https://www.microsoft.com/en-us/p/wikipedia/9wzdncrfhwm4?activetab=pivot:overviewtab). 
+
+### * Redirect PDFs to
+
+The option redirects PDFs to a seperate application if selected. This will not affect the default PDF handler, only PDFs that attempt to open in Microsoft Edge.
