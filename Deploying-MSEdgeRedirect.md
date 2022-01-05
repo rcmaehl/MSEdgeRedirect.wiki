@@ -85,7 +85,7 @@ Int|Name|Reason(s)
 87|ERROR_INVALID_PARAMETER|A passed command line flag was incorrect
 160|ERROR_BAD_ARGUMENTS|The Setup.ini file had one or more invalid values
 216|ERROR_EXE_MACHINE_TYPE_MISMATCH|You are running `MSEdgeRedirect_x86.exe` on a 64-bit machine
-4315|ERROR_MEDIA_INCOMPATIBLE|Microsoft Edge is currently set as the default browser. The action was aborted to prevent infinite looping.
+4315|ERROR_MEDIA_INCOMPATIBLE|The same Microsoft Edge is currently set as both the default browser and microsoft-edge handler. The action was aborted to prevent infinite looping.
 
 &nbsp;
 
