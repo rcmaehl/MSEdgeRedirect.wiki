@@ -56,9 +56,15 @@ Weather=Weather.gov
 # Deploying
 
 ## Deploying with Batch Files
-1. Put the `Setup.ini` file in the same directory as MSEdgeRedirect.exe
+1. Create the `Setup.ini` file
 
-2. Run `msedgeredirect.exe /silentinstall`
+2. Run the silent install command
+    * If you have the Setup.ini file in the same directory as the installer:\
+Run `msedgeredirect.exe /silentinstall`
+    * If you have the Setup.ini file in a separate directory from the installer:\
+Run `msedgeredirect.exe /silentinstall C:\Path\To\Setup.ini`
+
+        **UNC Paths are NOT YET supported.**
 
 3. `ERRORLEVEL` will report a code from the Return Values table
 
@@ -67,9 +73,15 @@ NOTE: Please be sure your are checking `ERRORLEVEL` not `%ERRORLEVEL%`.\
 See https://devblogs.microsoft.com/oldnewthing/20080926-00/?p=20743
 
 ## Deploying with Powershell Scripts
-1. Put the `Setup.ini` file in the same directory as MSEdgeRedirect.exe
+1. Create the `Setup.ini` file
 
-2. Run `$exit=(Start-Process MSEdgeRedirect.exe -ArgumentList "/silentinstall" -PassThru -Wait).ExitCode`
+2. Run the silent install command
+    * If you have the Setup.ini file in the same directory as the installer:\
+Run `$exit=(Start-Process MSEdgeRedirect.exe -ArgumentList "/silentinstall" -PassThru -Wait).ExitCode`
+    * If you have the Setup.ini file in a separate directory from the installer:\
+Run `$exit=(Start-Process MSEdgeRedirect.exe -ArgumentList "/silentinstall","C:\Path\To\Setup.ini" -PassThru -Wait).ExitCode`
+
+        **UNC Paths are NOT YET supported.**
 
 3. `$exit` will report a code from the Return Values table
 
