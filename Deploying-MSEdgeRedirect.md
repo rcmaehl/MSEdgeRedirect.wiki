@@ -68,6 +68,8 @@ Run `msedgeredirect.exe /silentinstall C:\Path\To\Setup.ini`
 
 3. `ERRORLEVEL` will report a code from the Return Values table
 
+4. (Optionally) Run `start microsoft-edge:www.google.com` to test the install
+
 &nbsp;\
 NOTE: Please be sure your are checking `ERRORLEVEL` not `%ERRORLEVEL%`.\
 See https://devblogs.microsoft.com/oldnewthing/20080926-00/?p=20743
@@ -84,6 +86,8 @@ Run `$exit=(Start-Process MSEdgeRedirect.exe -ArgumentList "/silentinstall","C:\
         **UNC Paths are NOT YET supported.**
 
 3. `$exit` will report a code from the Return Values table
+
+4. (Optionally) Run `start-process microsoft-edge:www.google.com` to test the install
 
 &nbsp;
 
