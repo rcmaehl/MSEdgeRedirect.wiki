@@ -1,3 +1,11 @@
+## License Page
+
+![](https://i.imgur.com/90G9E0K.png)
+
+The license page contains a brief summary of the [GNU Lesser General Public License v3](https://en.wikipedia.org/wiki/GNU_Lesser_General_Public_License), this is generally referred to as a [copyleft license](https://en.wikipedia.org/wiki/Copyleft). Additionally, a [TL;DR](https://www.merriam-webster.com/dictionary/TL%3BDR) summary of the license is prepended at the top.
+
+This license **MUST** be agreed to during an install or upgrade.
+
 ## Mode Page
 
 <Image Placeholder>
