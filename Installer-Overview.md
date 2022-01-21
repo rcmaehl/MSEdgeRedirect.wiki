@@ -6,34 +6,45 @@ The license page contains a brief summary of the [GNU Lesser General Public Lice
 
 This license **MUST** be agreed to during an install or upgrade.
 
+----
+
 ## Mode Page
 
-<Image Placeholder>
+![](https://i.imgur.com/k9WFe1h.png)
 
-### * Active Mode
+### Active Mode
 
-Active Mode is the best performing install choice. It requires admin rights for the install, and installs to the `%ProgramFiles%` folder. Active Mode uses [Image File Execution Options](https://docs.microsoft.com/en-us/previous-versions/windows/desktop/xperf/image-file-execution-options) to replace selected Microsoft Edge Builds and acts _before_ Microsoft Edge would run.
+  * Active Mode is the best performing install choice. It requires admin rights for the install, and installs to the `%ProgramFiles%` folder. Active Mode uses [Image File Execution Options](https://docs.microsoft.com/en-us/previous-versions/windows/desktop/xperf/image-file-execution-options) to replace selected Microsoft Edge Builds and acts _before_ Microsoft Edge would run.
 
-### * Service Mode
+### Service Mode
 
-Service Mode is the default install choice. It does not require admin rights, and only installs to your `%localappdata%` folder. Service Mode scans for new Microsoft Edge processes and acts only _after_ Microsoft Edge runs. In Service Mode, the application has a system tray icon.
-
+  * Service Mode is the default install choice. It does not require admin rights, and only installs to your `%localappdata%` folder. Service Mode scans for new Microsoft Edge processes and acts only _after_ Microsoft Edge runs. In Service Mode, the application has a system tray icon.\
+&nbsp;\
 ![](https://i.imgur.com/D6JPqXA.png)
 
-The system tray icon can be hidden by various means. Selecting `Hide MSEdge Redirect Icon from Tray` during the install will hide the icon by default. Additionally, choosing `Hide Icon` from the Tray Menu will hide it until the app is relaunched.
-
+	The system tray icon can be hidden by various means. Selecting `Hide MSEdge Redirect Icon from Tray` during the install will hide the icon by default. Additionally, choosing `Hide Icon` from the Tray Menu will hide it until the app is relaunched.\
+&nbsp;\
 ![](https://i.imgur.com/m0mYPQA.png)
 
 ----
 
 ## Settings Page
 
-<Image Placeholder>
+![](https://i.imgur.com/eQz4reK.png)
 
-### * De-embed Windows Store 'Apps'
+### De-embed Windows Store 'Apps'
 
-This option converts web apps from the Windows Store to their actual web pages in the browser. Any app that states "This app requires the latest version of Microsoft Edge" is a web app and will be de-embedded if this option is selected. An example of this is the [Wikipedia app](https://www.microsoft.com/en-us/p/wikipedia/9wzdncrfhwm4?activetab=pivot:overviewtab). 
+  * This option converts web apps from the Windows Store to their actual web pages in the browser. Any app that states "This app requires the latest version of Microsoft Edge" is a web app and will be de-embedded if this option is selected. An example of this is the [Wikipedia app](https://www.microsoft.com/en-us/p/wikipedia/9wzdncrfhwm4?activetab=pivot:overviewtab). 
 
-### * Redirect PDFs to
+### Redirect PDFs to
 
-The option redirects PDFs to a seperate application if selected. This will not affect the default PDF handler, only PDFs that attempt to open in Microsoft Edge.
+  * This option redirects PDFs to a seperate application if selected. This will not affect the default PDF handler, only PDFs that attempt to open in Microsoft Edge.
+
+### Replace Bing Search Results with
+
+  * This option swaps Bing.com, which is the default Windows Search Engine, to one of your choosing. Options include Ask, Baidu, Custom, DuckDuckGo, Ecosia, Google, Sogou, Yahoo, and Yandex. The default, if chosen, is Google.
+
+### Replace Weather Results with
+
+  * This option swaps MSN.com, which is the default Windows Weather Provider, to one of your choosing.  Options include AccuWeather, Weather.com, Weather.gov, Windy, WUnderground, and Ventusky. The default, if chosen, is Weather.com.
+
