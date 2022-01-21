@@ -48,3 +48,20 @@ This license **MUST** be agreed to during an install or upgrade.
 
   * This option swaps MSN.com, which is the default Windows Weather Provider, to one of your choosing.  Options include AccuWeather, Weather.com, Weather.gov, Windy, WUnderground, and Ventusky. The default, if chosen, is Weather.com.
 
+----
+
+## Finish Page
+
+![](https://i.imgur.com/4mB4Rz4.png)
+
+### Launch Service Mode Now
+
+  * If Service Mode was selected in the Mode Page, this option will launch MSEdge Redirect. This option is checked by default.
+
+### Create Start Menu Shortcuts
+
+  * This option will create shortcuts based on the mode selected on the Mode Page. If Active Mode, this option will create a shortcut to configure Settings. If Service Mode, this option will create a shortcut to launch MSEdge Redirect and a shortcut to configure settings. This option is checked by default.
+
+### Donate to the Project via Paypal
+
+  * This option will open the PayPal.Me page for Robert Maehl. Donations are always appreciated. This option is NOT checked by default.
