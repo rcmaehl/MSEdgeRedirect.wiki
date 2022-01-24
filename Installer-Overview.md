@@ -28,7 +28,11 @@ This license **MUST** be agreed to during an install or upgrade.
 
 ### Window Reader Mode (Coming Soon)
 
+  * Placeholder Description
+
 ### Edge Extension Mode (Coming Soon)
+
+  * Placeholder Description
 
 ----
 
