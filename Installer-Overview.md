@@ -26,6 +26,10 @@ This license **MUST** be agreed to during an install or upgrade.
 &nbsp;\
 ![](https://i.imgur.com/m0mYPQA.png)
 
+### Window Reader Mode (Coming Soon)
+
+### Edge Extension Mode (Coming Soon)
+
 ----
 
 ## Settings Page
