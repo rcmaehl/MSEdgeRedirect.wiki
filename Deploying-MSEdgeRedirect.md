@@ -107,4 +107,10 @@ Int|Name|Reason(s)
 
 # Maintenance and Continuous Use
 
-It is _highly_ recommended that you create a task scheduler task to keep msedge_no_ifeo.exe updated. Example Task Scheduler Tasks can be found in the [Task Scheduler Tasks folder in the Assets Folder](https://github.com/rcmaehl/MSEdgeRedirect/tree/main/Assets/Task%20Scheduler%20Tasks).
+## Keeping Edge off the Default Browser
+
+Microsoft likes to ocassionally break the Default Web Browser after updates. If you are have a Windows AD environment, it's recommended to use the [GPO recommended by Chrome Support](https://support.google.com/chrome/a/answer/7009292?hl=en#zippy=%2Cstep-create-a-group-policy-object). If this is not feasible, or you are using a non-enterprise Windows version, you can use [SetUserFTA](https://kolbi.cz/blog/2017/10/25/setuserfta-userchoice-hash-defeated-set-file-type-associations-per-user/).
+
+## Maintaining Edge when using Active Mode
+
+It is _highly_ recommended that you create a task scheduler task to keep msedge_no_ifeo.exe updated as Windows will complain if there is a version mismatch. Example Task Scheduler Tasks can be found in the [Task Scheduler Tasks folder in the Assets Folder](https://github.com/rcmaehl/MSEdgeRedirect/tree/main/Assets/Task%20Scheduler%20Tasks).
