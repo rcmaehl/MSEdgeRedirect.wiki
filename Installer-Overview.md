@@ -10,7 +10,7 @@ This license **MUST** be agreed to during an install or upgrade.
 
 ## Mode Page
 
-![](https://i.imgur.com/k9WFe1h.png)
+![](https://i.imgur.com/Irb9oTG.png)
 
 ### Active Mode
 
@@ -38,7 +38,21 @@ This license **MUST** be agreed to during an install or upgrade.
 
 ## Settings Page
 
-![](https://i.imgur.com/eQz4reK.png)
+![](https://i.imgur.com/IiKCH99.png)
+
+### Active Mode Options
+
+  * This option allows you to limit which Microsoft Edge Builds are affected by Active Mode. Edge Stable, Beta, Dev, and Canary are available to be selected. 
+
+### Service Mode Options
+
+#### Hide Service Mode from Tray
+
+  * This option hides the icon from the system tray.
+
+#### Start Service Mode with Windows
+
+  * This option adds a shortcut to MSEdgeRedirect in the user startup folder to have the application start with Windows.
 
 ### De-embed Windows Store 'Apps'
 
