@@ -2,6 +2,7 @@
 
 Create a Setup.ini file using the following guide
 
+BUSINESS? [Learn more about Branding, Promotions, and Priority Support](https://github.com/rcmaehl/MSEdgeRedirect/wiki/Business-Branding,-Promotions,-and-Priority-Support)
 &nbsp;
 
 ## Config Section
