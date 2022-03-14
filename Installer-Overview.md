@@ -38,7 +38,7 @@ This license **MUST** be agreed to during an install or upgrade.
 
 ## Settings Page
 
-![](https://i.imgur.com/IiKCH99.png)
+![](https://i.imgur.com/ZMZkdkb.png)
 
 ### Active Mode Options
 
