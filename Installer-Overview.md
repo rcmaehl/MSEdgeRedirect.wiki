@@ -68,7 +68,7 @@ This license **MUST** be agreed to during an install or upgrade.
 
 ### Replace Weather Results with
 
-  * This option swaps MSN.com, which is the default Windows Weather Provider, to one of your choosing.  Options include AccuWeather, Weather.com, Weather.gov, Windy, WUnderground, and Ventusky. The default, if chosen, is Weather.com.
+  * This option swaps MSN.com, which is the default Windows Weather Provider, to one of your choosing.  Options include AccuWeather, DarkSky, Weather.com, Weather.gov, Windy, WUnderground, Ventusky, and Yandex The default, if chosen, is Weather.com.
 
 ----
 
