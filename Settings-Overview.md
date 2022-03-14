@@ -47,7 +47,7 @@ NoUpdates|REG_DWORD|`0` or `1`
 PDFApp|REG_SZ|`<a valid file path>`
 Search|REG_SZ|`Ask`, `Baidu`, `Custom`, `DuckDuckGo`, `Ecosia`, `Google`, `Sogou`, `Yahoo`, OR `Yandex`
 SearchPath|REG_SZ|`<a valid URL>`
-Weather|REG_SZ|`Weather.com` OR `Weather.gov`
+Weather|REG_SZ|`AccuWeather`, `DarkSky`, `Weather.com`, `Weather.gov`, `Windy`, `WUnderground`, `Ventusky`, OR `Yandex`
 
 ## When Using .ini File
 
