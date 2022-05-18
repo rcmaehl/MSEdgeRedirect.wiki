@@ -54,21 +54,21 @@ This license **MUST** be agreed to during an install or upgrade.
 
   * This option adds a shortcut to MSEdgeRedirect in the user startup folder to have the application start with Windows.
 
-### De-embed Windows Store 'Apps'
+### Windows Store 'Apps'
 
   * This option converts web apps from the Windows Store to their actual web pages in the browser. Any app that states "This app requires the latest version of Microsoft Edge" is a web app and will be de-embedded if this option is selected. An example of this is the [Wikipedia app](https://www.microsoft.com/en-us/p/wikipedia/9wzdncrfhwm4?activetab=pivot:overviewtab). 
 
-### Redirect PDFs to
+### PDF Handler
 
   * This option redirects PDFs to a seperate application if selected. This will not affect the default PDF handler, only PDFs that attempt to open in Microsoft Edge.
 
-### Replace Bing Search Results with
+### Bing Search
 
   * This option swaps Bing.com, which is the default Windows Search Engine, to one of your choosing. Options include Ask, Baidu, Custom, DuckDuckGo, Ecosia, Google, Sogou, Yahoo, and Yandex. The default, if chosen, is Google.
 
-### Replace Weather Results with
+### MSN Weather
 
-  * This option swaps MSN.com, which is the default Windows Weather Provider, to one of your choosing.  Options include AccuWeather, DarkSky, Weather.com, Weather.gov, Windy, WUnderground, Ventusky, and Yandex The default, if chosen, is Weather.com.
+  * This option swaps MSN.com, which is the default Windows Weather Provider, to one of your choosing.  Options include AccuWeather, DarkSky, Weather.com, Weather.gov, Windy, WUnderground, Ventusky, and Yandex. The default, if chosen, is Weather.com.
 
 ----
 
