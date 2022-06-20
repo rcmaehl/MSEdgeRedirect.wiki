@@ -18,16 +18,18 @@ Edges|* Stable<br />* Beta<br />* Dev<br />* Canary|**ONLY VALID FOR *ACTIVE*
 NoApps|* True<br />* False|**IF TRUE:** de-embeds Windows Store "apps" that run in Edge to their fallback URLs (TikTok, Twitter, Wikipedia, and more)|False|0.5.0.0|-
 NoBing|* True<br />* False|**IF TRUE:** redirects Bing Searches to the Search Engine as configured using the *Search* key|False|0.5.0.0|-
 NoEdge|* True<br />* False|**IF TRUE:** prevents any Microsoft Edge from launching, instead launching the default browser|False|0.6.0.0|-
-NoMSN |* True<br />* False|**IF TRUE:** redirects MSN Weather to the Weather Provider as configured using the *Weather* key|False|0.6.0.0|-
+NoMSN |* True<br />* False|**IF TRUE:** redirects MSN Weather to the Weather Provider as configured using the *Weather* key|False|0.6.6.0|-
+NoNews|* True<br />* False|**IF TRUE:** redirects Bing/MSN News to the "I'm Feeling Lucky" Provider as configured using the *News* key|False|0.6.0.0|-
 NoPDFs|* True<br />* False|**IF TRUE:** redirects PDF files to the Application Path as configured using the *PDFApp* key|False|0.5.0.0|-
 NoTray|* True<br />* False|**ONLY VALID FOR *SERVICE* MODE**<br /><br />**IF TRUE:** hides the system tray icon for MSEdgeRedirect|False|0.5.0.0|-
 NoUpdates|* True<br />* False|**IF TRUE:** prevents the application from checking for updates|False|0.5.0.0|-
+News|* Bing<br />* Google|**IF SET:** Redirects Bing/MSN News to the "I'm Feeling Lucky" Provider selected|`<empty>`|0.6.6.0|-
 PDFApp|`<File Path>`|A non-relative path to an executable that will handle redirected PDF files|`<empty>`|0.5.0.0|-
 Search|* Ask<br />* Baidu<br />* Custom<br />\*&nbsp;DuckDuckGo<br />* Ecosia<br />* Google<br />* Sogou<br />* Yahoo<br />* Yandex|**IF SET:** Redirects Web Searches to the Search Engine selected<br /><br />**IF CUSTOM:** Redirects Web Searches to the URL as configured using the *SearchPath* key|`<empty>`|0.5.0.0|-
 SearchPath|`<URL>`|A URL path that the search query will be appended to|`<empty>`|0.5.0.0|-
 StartMenu|* Full<br />* AppOnly<br />* None|Shortcuts added to `shell:common programs` for *Active* Type or `shell:programs` for *Service* Type<br /><br />**IF FULL:** the application adds start menu items for launching the application and configuring it<br /><br />**ONLY VALID FOR *SERVICE* MODE:**<br /><br />**IF APPONLY:** the application adds a start menu item only for launching the application|Full|0.5.0.0|0.6.0.0
 Startup|* True<br />* False|**ONLY VALID FOR *SERVICE* MODE**<br /><br />**IF TRUE:** the application runs on startup by adding a shortcut to `shell:common startup` for *System* Type or `shell:startup` for *User* Type|True|0.5.0.0|-
-Weather|\*&nbsp;AccuWeather<br />\*&nbsp;Darksky<br />\*&nbsp;Windy<br />\*&nbsp;WUnderground<br />\*&nbsp;Weather.com<br />\*&nbsp;Weather.gov<br />\*&nbsp;Ventusky<br \>\*&nbsp;Yandex|**IF SET:** Redirects Weather Searches to the Weather Provider selected|`<empty>`|0.6.0.0|0.6.3.0
+Weather|\*&nbsp;AccuWeather<br />\*&nbsp;Darksky<br />\*&nbsp;Windy<br />\*&nbsp;WUnderground<br />\*&nbsp;Weather.com<br />\*&nbsp;Weather.gov<br />\*&nbsp;Ventusky<br />\*&nbsp;Yandex|**IF SET:** Redirects Weather Searches to the Weather Provider selected|`<empty>`|0.6.0.0|0.6.3.0
 
 ## Example File
 ```
