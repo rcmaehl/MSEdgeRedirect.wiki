@@ -27,7 +27,7 @@ Search|* Ask<br />* Baidu<br />* Custom<br />\*&nbsp;DuckDuckGo<br />* Ecosi
 SearchPath|`<URL>`|A URL path that the search query will be appended to|`<empty>`|0.5.0.0|-
 StartMenu|* Full<br />* AppOnly<br />* None|Shortcuts added to `shell:common programs` for *Active* Type or `shell:programs` for *Service* Type<br /><br />**IF FULL:** the application adds start menu items for launching the application and configuring it<br /><br />**ONLY VALID FOR *SERVICE* MODE:**<br /><br />**IF APPONLY:** the application adds a start menu item only for launching the application|Full|0.5.0.0|0.6.0.0
 Startup|* True<br />* False|**ONLY VALID FOR *SERVICE* MODE**<br /><br />**IF TRUE:** the application runs on startup by adding a shortcut to `shell:common startup` for *System* Type or `shell:startup` for *User* Type|True|0.5.0.0|-
-Weather|\*&nbsp;AccuWeather<br />\*&nbsp;Windy<br />\*&nbsp;WUnderground<br />\*&nbsp;Weather.com<br />\*&nbsp;Weather.gov<br />\*&nbsp;Ventusky|**IF SET:** Redirects Weather Searches to the Weather Provider selected|`<empty>`|0.6.0.0|0.6.1.0
+Weather|\*&nbsp;AccuWeather<br />\*&nbsp;Darksky<br />\*&nbsp;Windy<br />\*&nbsp;WUnderground<br />\*&nbsp;Weather.com<br />\*&nbsp;Weather.gov<br />\*&nbsp;Ventusky<br \>\*&nbsp;Yandex|**IF SET:** Redirects Weather Searches to the Weather Provider selected|`<empty>`|0.6.0.0|0.6.3.0
 
 ## Example File
 ```
