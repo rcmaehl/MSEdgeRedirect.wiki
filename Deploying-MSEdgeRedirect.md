@@ -18,12 +18,15 @@ Edges|* Stable<br />* Beta<br />* Dev<br />* Canary|**ONLY VALID FOR *ACTIVE*
 NoApps|* True<br />* False|**IF TRUE:** de-embeds Windows Store "apps" that run in Edge to their fallback URLs (TikTok, Twitter, Wikipedia, and more)|False|0.5.0.0|-
 NoBing|* True<br />* False|**IF TRUE:** redirects Bing Searches to the Search Engine as configured using the *Search* key|False|0.5.0.0|-
 NoEdge|* True<br />* False|**IF TRUE:** prevents any Microsoft Edge from launching, instead launching the default browser|False|0.6.0.0|-
-NoMSN |* True<br />* False|**IF TRUE:** redirects MSN Weather to the Weather Provider as configured using the *Weather* key|False|0.6.6.0|-
-NoNews|* True<br />* False|**IF TRUE:** redirects Bing/MSN News to the "I'm Feeling Lucky" Provider as configured using the *News* key|False|0.6.0.0|-
+NoImgs|* True<br />* False|**IF TRUE:** redirects Bing Images to the Images Provider as configured using the *Images* key|False|0.7.0.0|-
+NoMSN |* True<br />* False|**IF TRUE:** redirects MSN Weather to the Weather Provider as configured using the *Weather* key|False|0.6.0.0|-
+NoNews|* True<br />* False|**IF TRUE:** redirects Bing/MSN News to the "I'm Feeling Lucky" Provider as configured using the *News* key|False|0.6.6.0|-
 NoPDFs|* True<br />* False|**IF TRUE:** redirects PDF files to the Application Path as configured using the *PDFApp* key|False|0.5.0.0|-
 NoTray|* True<br />* False|**ONLY VALID FOR *SERVICE* MODE**<br /><br />**IF TRUE:** hides the system tray icon for MSEdgeRedirect|False|0.5.0.0|-
 NoUpdates|* True<br />* False|**IF TRUE:** prevents the application from checking for updates|False|0.5.0.0|-
-News|* Bing<br />* Google|**IF SET:** Redirects Bing/MSN News to the "I'm Feeling Lucky" Provider selected|`<empty>`|0.6.6.0|-
+Images|* Baidu<br />* Custom<br />\*&nbsp;DuckDuckGo<br />* Ecosia<br />* Google<br />* Sogou<br />* Yahoo<br />* Yandex|**IF SET:** Redirects Image Searches to the Image Provider selected|`<empty>`|0.7.0.0|-
+ImagePath|`<URL>`|A URL path that an image query will be appended to|`<empty>`|0.7.0.0|-
+News|* Bing<br />* Google|**IF SET:** Redirects Bing/MSN News to the "I'm Feeling Lucky" Provider selected|`<empty>`|0.7.0.0|-
 PDFApp|`<File Path>`|A non-relative path to an executable that will handle redirected PDF files|`<empty>`|0.5.0.0|-
 Search|* Ask<br />* Baidu<br />* Custom<br />\*&nbsp;DuckDuckGo<br />* Ecosia<br />* Google<br />* Sogou<br />* Yahoo<br />* Yandex|**IF SET:** Redirects Web Searches to the Search Engine selected<br /><br />**IF CUSTOM:** Redirects Web Searches to the URL as configured using the *SearchPath* key|`<empty>`|0.5.0.0|-
 SearchPath|`<URL>`|A URL path that the search query will be appended to|`<empty>`|0.5.0.0|-
@@ -42,10 +45,13 @@ Edges=Stable,Beta,Dev,Canary
 NoApps=True
 NoBing=True
 NoEdge=True
+NoImgs=True
 NoMSN=True
 NoPDFs=True
 NoTray=True
 NoUpdates=True
+Images=Google
+News=DuckDuckGo
 PDFApp=C:\Program Files (x86)\Google\Chrome\Application\chrome.exe
 Search=Custom
 SearchPath=https://search.aol.com/aol/search?q=
