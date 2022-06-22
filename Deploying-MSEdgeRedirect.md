@@ -14,12 +14,12 @@ Mode|* Active<br />* Service|**IF ACTIVE:** a system-wide, always ready, insta
 ## Settings Section
 Key Name|Valid Values|Description|Default|Added|Modified
 ----|----|----|----|----|-----
-Edges|* Stable<br />* Beta<br />* Dev<br />* Canary|**ONLY VALID FOR *ACTIVE* MODE**<br /><br />A **comma separated** list of Edge Browsers to redirect|Stable, Beta|0.5.0.0|-
+Edges|* Stable<br />* Beta<br />* Dev<br />* Canary<br />* Removed|**ONLY VALID FOR *ACTIVE* MODE**<br /><br />A **comma separated** list of Edge Browsers to redirect|Stable, Beta|0.5.0.0|0.7.0.0
 NoApps|* True<br />* False|**IF TRUE:** de-embeds Windows Store "apps" that run in Edge to their fallback URLs (TikTok, Twitter, Wikipedia, and more)|False|0.5.0.0|-
 NoBing|* True<br />* False|**IF TRUE:** redirects Bing Searches to the Search Engine as configured using the *Search* key|False|0.5.0.0|-
 NoImgs|* True<br />* False|**IF TRUE:** redirects Bing Images to the Images Provider as configured using the *Images* key|False|0.7.0.0|-
 NoMSN |* True<br />* False|**IF TRUE:** redirects MSN Weather to the Weather Provider as configured using the *Weather* key|False|0.6.0.0|-
-NoNews|* True<br />* False|**IF TRUE:** redirects Bing/MSN News to the "I'm Feeling Lucky" Provider as configured using the *News* key|False|0.6.6.0|-
+NoNews|* True<br />* False|**IF TRUE:** redirects Bing/MSN News to the "I'm Feeling Lucky" Provider as configured using the *News* key|False|0.7.0.0|-
 NoPDFs|* True<br />* False|**IF TRUE:** redirects PDF files to the Application Path as configured using the *PDFApp* key|False|0.5.0.0|-
 NoTray|* True<br />* False|**ONLY VALID FOR *SERVICE* MODE**<br /><br />**IF TRUE:** hides the system tray icon for MSEdgeRedirect|False|0.5.0.0|-
 NoUpdates|* True<br />* False|**IF TRUE:** prevents the application from checking for updates|False|0.5.0.0|-
