@@ -108,6 +108,7 @@ Int|Name|Reason(s)
 87|ERROR_INVALID_PARAMETER|A passed command line flag was incorrect
 160|ERROR_BAD_ARGUMENTS|The Setup.ini file had one or more invalid values
 216|ERROR_EXE_MACHINE_TYPE_MISMATCH|You are running `MSEdgeRedirect_x86.exe` on a 64-bit machine
+1359|ERROR_INTERNAL_ERROR|The program encountered an unexpected system or program state. Please create a bug report with the PEBIAT.log file attached
 4315|ERROR_MEDIA_INCOMPATIBLE|The same Microsoft Edge is currently set as both the default browser and microsoft-edge handler. The action was aborted to prevent infinite looping.
 
 &nbsp;
