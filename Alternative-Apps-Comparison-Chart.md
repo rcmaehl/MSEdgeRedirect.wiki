@@ -1,4 +1,4 @@
- |[ChrEdgeFkOff](https://github.com/AveYo/fox/blob/main/ChrEdgeFkOff.cmd)|[NoMoreEdge](https://github.com/HarshalKudale/NoMoreEdge)|[MSEdgeRedirect](https://github.com/rcmaehl/MSEdgeRedirect/)
+ |[OpenWebSearch](https://github.com/AveYo/fox/blob/main/OpenWebSearch.cmd)|[NoMoreEdge](https://github.com/HarshalKudale/NoMoreEdge)|[MSEdgeRedirect](https://github.com/rcmaehl/MSEdgeRedirect/)
 ----|----|----|----
 Redirection Modes|IFEO<br/><br/>|IFEO<br/><br/>|URI Detection<sup>*</sup><br/>or IFEO<sup>†</sup>
 Redirects Search|☑|☑|☑
