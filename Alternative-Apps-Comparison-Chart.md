@@ -1,21 +1,21 @@
- |[OpenWebSearch](https://github.com/AveYo/fox/blob/main/OpenWebSearch.cmd)|[MSEdgeRedirect](https://github.com/rcmaehl/MSEdgeRedirect/)
-----|----|----
-Redirection Modes|IFEO<br/><br/>|URI Detection<sup>*</sup><br/>or IFEO<sup>†</sup>
-Redirects Search|☑|☑
-Installs without Admin| |☑<sup>*</sup>
-Works without Edge Installed|☑|☑‡
-Windows 11 Support|☑|☑
-Windows 10 21H2+ Support|☑|☑
-Windows on ARM Support|☑|
-Installs System Wide|☑|☑<sup>†</sup>
-Can be Silently Deployed|☑|☑
-Update Checker Module| |☑
-Search Engine Customizations| |☑, 9
-Search Engine Shortcut Support| |
-Weather Forecast Customizations| |☑, 6
-Customizable Edge Support| |☑<sup>†</sup>
-Can be used Portably (USB)| |☑<sup>§</sup>
-Supports GPO Registry Keys| |☑
+ |[Wedge](https://github.com/MarcGuiselin/wedge)|[OpenWebSearch](https://github.com/AveYo/fox/blob/main/OpenWebSearch.cmd)|[MSEdgeRedirect](https://github.com/rcmaehl/MSEdgeRedirect/)
+----|----|----|----
+Redirection Modes|IFEO<br/><br/>|IFEO<br/><br/>|URI Detection<sup>*</sup><br/>or IFEO<sup>†</sup>
+Redirects Search|☑|☑|☑
+Installs without Admin| | |☑<sup>*</sup>
+Works without Edge Installed| |☑|☑‡
+Windows 11 Support|☑|☑|☑
+Windows 10 21H2+ Support|☑|☑|☑
+Windows on ARM Support| |☑|
+Installs System Wide|☑|☑|☑<sup>†</sup>
+Can be Silently Deployed| |☑|☑
+Update Checker Module| | |☑
+Search Engine Customizations| | |☑, 9
+Search Engine Shortcut Support| | |
+Weather Forecast Customizations| | |☑, 6
+Customizable Edge Support| | |☑<sup>†</sup>
+Can be used Portably (USB)| | |☑<sup>§</sup>
+Supports GPO Registry Keys| | |☑
 
 ## MSEdgeRedirect vs Now Discontinued Apps
  |[Edge Deflector](https://github.com/da2x/EdgeDeflector)|[Search Deflector](https://github.com/spikespaz/search-deflector)|[NoMoreEdge](https://github.com/HarshalKudale/NoMoreEdge)|[MSEdgeRedirect](https://github.com/rcmaehl/MSEdgeRedirect/)
