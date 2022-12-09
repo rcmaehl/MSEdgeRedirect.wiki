@@ -4,6 +4,7 @@
 Settings Values will attempt to be read from the following locations in the following order:
 
 * `HKLM\SOFTWARE\Policies\Robert Maehl Software\MSEdgeRedirect`
+* `HKCU\SOFTWARE\Policies\Robert Maehl Software\MSEdgeRedirect` - As of 0.7.3.0
 * `HKLM\SOFTWARE\Robert Maehl Software\MSEdgeRedirect`
 * `HKCU\SOFTWARE\Robert Maehl Software\MSEdgeRedirect`
 * `%LocalAppData%\MSEdgeRedirect\Settings.ini`
