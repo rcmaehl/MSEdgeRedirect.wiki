@@ -42,5 +42,5 @@ Supports GPO Registry Keys| | | |☑
 <sub><sup>\* When using Service Mode \
   † When using Active Mode \
   ‡ When using Active Mode and [@AveYo](https://github.com/AveYo)'s [Edge Removal](https://github.com/AveYo/fox/blob/main/Edge_Removal.bat) \
-  § When using /portable flag, uses Service Mode
+  § When using /portable flag, uses Service Mode \
   ‖ Wedge updates by notifying the user via Chrometana Pro</sub></sup>
