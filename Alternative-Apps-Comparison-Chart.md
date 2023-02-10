@@ -9,7 +9,7 @@ Windows 10 21H2+ Support|☑|☑|☑
 Windows on ARM Support| |☑|
 Installs System Wide|☑|☑|☑<sup>†</sup>
 Can be Silently Deployed| |☑|☑
-Update Checker Module| | |☑
+Update Checker Module|☑<sup>‖</sup>| |☑
 Search Engine Customizations| | |☑, 9
 Search Engine Shortcut Support| | |
 Weather Forecast Customizations| | |☑, 6
@@ -42,4 +42,5 @@ Supports GPO Registry Keys| | | |☑
 <sub><sup>\* When using Service Mode \
   † When using Active Mode \
   ‡ When using Active Mode and [@AveYo](https://github.com/AveYo)'s [Edge Removal](https://github.com/AveYo/fox/blob/main/Edge_Removal.bat) \
-  § When using /portable flag, uses Service Mode</sub></sup>
+  § When using /portable flag, uses Service Mode
+  ‖ Wedge updates by notifying the user via Chrometana Pro</sub></sup>
