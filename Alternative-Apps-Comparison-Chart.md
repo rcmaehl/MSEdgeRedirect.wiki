@@ -3,6 +3,7 @@
 Redirection Modes|IFEO<br/><br/>|IFEO<br/><br/>|URI Detection<sup>*</sup><br/>or IFEO<sup>†</sup>
 Redirects Search|☑|☑|☑
 Installs without Admin| | |☑<sup>*</sup>
+Redirects non-URI URLs|☑<sup>‖</sup>| |
 Works without Edge Installed| |☑|☑‡
 Windows 11 Support|☑|☑|☑
 Windows 10 21H2+ Support|☑|☑|☑
@@ -23,7 +24,8 @@ Supports GPO Registry Keys| | |☑
 Redirection Modes|URI Handler<br/><br/>|URI Handler<br/><br/>|IFEO<br/><br/>|URI Detection<sup>*</sup><br/>or IFEO<sup>†</sup>
 Redirects Search|☑|☑|☑|☑|☑|☑
 Installs without Admin|☑| | |☑<sup>*</sup>
-Works without Edge Installed||||☑‡
+Redirects non-URI URLs| | | |
+Works without Edge Installed| | | |☑‡
 Windows 11 Support| | |☑|☑
 Windows 10 21H2+ Support| | |☑|☑
 Windows on ARM Support| | |☑|
@@ -43,4 +45,4 @@ Supports GPO Registry Keys| | | |☑
   † When using Active Mode \
   ‡ When using Active Mode and [@AveYo](https://github.com/AveYo)'s [Edge Removal](https://github.com/AveYo/fox/blob/main/Edge_Removal.bat) \
   § When using /portable flag, uses Service Mode \
-  ‖ Wedge updates by notifying the user via Chrometana Pro</sub></sup>
+  ‖ Wedge implements this feature using Chrometana Pro</sub></sup>
