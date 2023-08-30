@@ -115,7 +115,7 @@ Int|Name|Reason(s)
 
 # Maintenance and Continuous Use
 
-## Keeping Edge off the Default Browser
+## Keeping Edge off the Default Browser (0.8.0.0 and earlier)
 
 Microsoft likes to ocassionally break the Default Web Browser after updates. If you are have a Windows AD environment, it's recommended to use the [GPO recommended by Chrome Support](https://support.google.com/chrome/a/answer/7009292?hl=en#zippy=%2Cstep-create-a-group-policy-object). If this is not feasible, or you are using a non-enterprise Windows version, you can use [SetUserFTA](https://kolbi.cz/blog/2017/10/25/setuserfta-userchoice-hash-defeated-set-file-type-associations-per-user/).
 
