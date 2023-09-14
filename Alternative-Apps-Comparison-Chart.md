@@ -3,7 +3,7 @@
 
  |[Wedge](https://github.com/MarcGuiselin/wedge)|[OpenWebSearch](https://github.com/AveYo/fox/blob/main/OpenWebSearch.cmd)|[GoAwayEdge](https://github.com/valnoxy/GoAwayEdge)|[MSEdgeRedirect](https://github.com/rcmaehl/MSEdgeRedirect/)
 ----|----|----|----|----
-Redirection Modes|IFEO<br/><br/>|IFEO<br/><br/>|IFEO<br/><br/>|URI Detection<sup>*</sup><br/>or IFEO<sup>†</sup>
+Redirection Modes|IFEO (and optional<br/>Browser Extension)<br/>|IFEO<br/><br/>|IFEO<br/><br/>|URI Detection<sup>*</sup><br/>or IFEO<sup>†</sup>
 Redirects Search|☑|☑|☑|☑
 Installs without Admin| | | |☑<sup>*</sup>
 Redirects non-URI URLs|☑<sup>‖</sup>| |
