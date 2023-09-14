@@ -1,3 +1,6 @@
+## Am I missing one? Please [open an issue](https://github.com/rcmaehl/MSEdgeRedirect/issues/new?assignees=&labels=enhancement&projects=&template=something-else.md&title=) so I can add it!
+
+
  |[Wedge](https://github.com/MarcGuiselin/wedge)|[OpenWebSearch](https://github.com/AveYo/fox/blob/main/OpenWebSearch.cmd)|[GoAwayEdge](https://github.com/valnoxy/GoAwayEdge)|[MSEdgeRedirect](https://github.com/rcmaehl/MSEdgeRedirect/)
 ----|----|----|----|----
 Redirection Modes|IFEO<br/><br/>|IFEO<br/><br/>|IFEO<br/><br/>|URI Detection<sup>*</sup><br/>or IFEO<sup>†</sup>
