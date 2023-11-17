@@ -13,7 +13,7 @@ Windows 10 21H2+ Support|☑|☑|☑|☑
 Windows on ARM Support| |☑| |
 Installs System Wide|☑|☑|☑|☑<sup>†</sup>
 Can be Silently Deployed| |☑| |☑
-Update Checker Module|☑<sup>‖</sup>| | |☑
+Update Checker Module|☑<sup>‖</sup>| |☑|☑
 Search Engine Customizations|☑, 4<sup>‖</sup>| |☑, 9|☑, 9
 Search Engine Shortcut Support| | |
 Weather Forecast Customizations| | | |☑, 6
