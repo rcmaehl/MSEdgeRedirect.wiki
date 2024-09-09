@@ -7,12 +7,12 @@ Redirection Modes|IFEO (and optional<br/>Browser Extension)<br/>|IFEO<br/><br/>|
 Redirects Search|☑|☑|☑|☑
 Installs without Admin| | | |☑<sup>*</sup>
 Redirects non-URI URLs|☑<sup>‖</sup>| |
-Works without Edge Installed| |☑|Soon|☑‡
+Works without Edge Installed| |☑|☑|☑‡
 Windows 11 Support|☑|☑|☑|☑
 Windows 10 21H2+ Support|☑|☑|☑|☑
 Windows on ARM Support| |☑| |
 Installs System Wide|☑|☑|☑|☑<sup>†</sup>
-Can be Silently Deployed| |☑|Soon|☑
+Can be Silently Deployed| |☑|☑|☑
 Update Checker Module|☑<sup>‖</sup>| |☑|☑
 Search Engine Customizations|☑, 4<sup>‖</sup>| |☑, 9|☑, 9
 Search Engine Shortcut Support| | |
