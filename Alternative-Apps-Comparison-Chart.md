@@ -16,8 +16,8 @@ Can be Silently Deployed| |☑|☑|☑
 Update Checker Module|☑<sup>‖</sup>| |☑|☑
 Search Engine Customizations|☑, 4<sup>‖</sup>| |☑, 9|☑, 9
 Search Engine Shortcut Support| | |
-Weather Forecast Customizations| | |Soon|☑, 6
-Custom AI Sidebar| | |Soon|
+Weather Forecast Customizations| | |☑|☑, 6
+Custom AI Sidebar| | |☑, 6|
 Customizable Edge Support| | |☑|☑<sup>†</sup>
 Can be used Portably (USB)| | | |☑<sup>§</sup>
 Supports GPO Registry Keys| | | |☑
