@@ -14,9 +14,9 @@ Windows on ARM Support| |☑| |
 Installs System Wide|☑|☑|☑|☑<sup>†</sup>
 Can be Silently Deployed| |☑|☑|☑
 Update Checker Module|☑<sup>‖</sup>| |☑|☑
-Search Engine Customizations|☑, 4<sup>‖</sup>| |☑, 9|☑, 9
+Search Engine Customizations|☑, 4<sup>‖</sup>| |☑, 9|☑, 12
 Search Engine Shortcut Support| | |
-Weather Forecast Customizations| | |☑|☑, 6
+Weather Forecast Customizations| | |☑|☑, 8
 Custom AI Sidebar| | |☑, 6|
 Customizable Edge Support| | |☑|☑<sup>†</sup>
 Can be used Portably (USB)| | | |☑<sup>§</sup>
